@@ -13,7 +13,7 @@
   "Examples of conflicting desires include wanting a creative life \"but\" never wanting to get rejected, or wanting to run a marathon \"but\" not wanting to get tired.",
   "People often hide the \"but\" and do not say it out loud."
  ],
- "content": "The creator introduces an actual carrot and an actual water bottle, and a golden object representing a donkey for a thought experiment. He describes \"Buridan's philosophy experiment from a couple hundred years ago\", where a donkey is hungry and thirsty and has complete freedom to move. The donkey is halfway between a pile of carrots and a bucket of water. The creator claims the donkey is trapped because moving toward the water moves him away from the carrot, which he cannot do because he is hungry, and vice versa. As a result of being trapped, the experiment ends with the donkey dying of hunger and thirst. The creator claims that all people do this with one simple word, which is \"but\". People say, \"I want this, but I also want that, right?\" He provides examples: \"I want to have a creative life, but I never want to get rejected,\" and \"I want to run the marathon, but I don't want to get tired.\" The creator states that people hide the \"but\" and do not say it out loud.",
+ "content": "Here's [music] an actual carrot, and here's actual water. This is not actually a donkey [music], but let's pretend this is a donkey, okay? In Buridan's philosophy experiment from a couple hundred years ago, the donkey [music] is hungry and thirsty. He has complete freedom, he can move, and he's halfway between a pile of carrots and a bucket of water. [music] And he's trapped because every time he moves toward the water, he's moving away from the carrot [music]. Can't do that cuz he's hungry. And every time he moves toward the carrot, he's moving away from the water. Can't do that cuz he's thirsty. And so, [music] in the experiment, because we're trapped, we end up dying of hunger and thirst. And all of us do this, and we do it with one simple [music] word, which is but. I want this, but I also want that, right? I want to have a creative life, but I never [music] want to get rejected. I want to run the marathon, but I don't want to get tired. And we hide the but. We don't say the but out loud.",
  "status": "done",
  "embedding": [
   0.004459,
@@ -787,5 +787,5 @@
  ],
  "proven": false,
  "creator": "",
- "original": false
+ "original": true
 }
