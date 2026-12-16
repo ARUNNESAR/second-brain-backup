@@ -13,7 +13,7 @@
   "The employee asks the manager to speak with the founder to discuss the situation.",
   "The manager asks for 24 hours to look into the matter."
  ],
- "content": "An employee tells their manager, \"Boss, I received an offer from another company.\" The manager asks if they are serious about it. The employee confirms they have the offer letter and need to respond by Friday, but wanted to speak to the manager first. When the manager asks about the offer, the employee says, \"It is a 30% jump on my current CTC. And a senior engineer title.\" The manager replies that it is a big number and doubts they can match it. The employee clarifies, \"I'm not asking you to match it today, but if you can maybe chat on this with the founder and let me know by Friday.\" The employee explains they want to stay because they like it there and know the team well. The manager responds, \"Okay, how about you give me 24 hours?\" The employee agrees and thanks the manager.",
+ "content": "Boss, I received an offer from another company. >> Wow. Okay, Malaya. And you're serious about it? >> Yes. I have the offer letter and they've given me till Friday to respond, but I wanted to speak to you first. >> What's the offer looking like? >> It is a 30% jump on my current CTC and a senior engineer title. >> Wow. That's a big number. I I seriously don't think we'd be able to match it. >> Yeah. Well, I'm not asking you to match it today, but if you can maybe chat on this with the founder and let me know by Friday because I like it here and I'm well versed with the team. So if possible, I would like to stay. >> Okay. How about you give me 24 hours? >> That works. Thank you.",
  "status": "done",
  "embedding": [
   -0.028381,
@@ -787,5 +787,5 @@
  ],
  "proven": false,
  "creator": "",
- "original": false
+ "original": true
 }
