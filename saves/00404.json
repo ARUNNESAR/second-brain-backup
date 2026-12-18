@@ -13,7 +13,7 @@
   "Lag compensation works by having the server timestamp shots, look back at stored game states, and rewind the fight to the exact moment the shot was fired.",
   "If your hitbox was still visible in that past moment, the hit counts even if your screen shows you safely behind cover."
  ],
- "content": "The creator explains why players sometimes get shot after making it behind cover in games like Call of Duty. The same gunfight happens across three different perspectives: your screen, the enemy's screen, and the server. On your screen you have already sprinted behind the wall, but on the enemy's screen you are still exposed for a split second longer, and the server tracks both moments with timestamps. When the enemy fires, the input travels across the internet to the server. If the server only checked your current position, a shot looking perfect on the enemy's screen would miss. Instead, games use lag compensation. The server receives a shot with a timestamp, looks back at stored game states, rewinds the fight to the moment the shot was fired, and checks where every player was at that instant. If your hitbox was still visible in that past moment, the hit counts, even if your screen already shows you safely behind cover. The server decides the result from a slightly earlier version of the fight, meaning you did not get shot through the wall; you got shot before the server thinks you reached cover.",
+ "content": "You made it behind cover, but Call of Duty still says you got shot. Here's the engineering behind why. Watch the same gunfight from three different perspectives. On your screen, you've already sprinted behind the wall. On the enemy screen, you're still exposed for a split second longer. And on the server, both of those moments are being tracked with timestamps. Now the shot happens. By the time the enemy fires, that input still has to travel across the internet to the server. But if the server only checked where you are right now, a shot that looked perfect on the enemy screen would miss [music] almost every time. So games like Call of Duty do something smarter. The shot arrives with a timestamp. The server looks [music] back at its stored game states, rewinds the fight to the moment that shot was fired, and checks where every player was at that instant. If your hitbox was still visible in that past moment, the hit counts, even if your screen already shows you safely behind cover. That's called lag compensation. And here's the part that makes it feel unfair. Your game is showing the world as fast as it can, but the server is deciding the result from a slightly earlier version of the fight. So you didn't get shot through the wall. You got shot before the server thinks you reached it. Should the game favor what you saw or what the shooter saw?",
  "status": "done",
  "embedding": [
   -0.020204,
@@ -787,5 +787,5 @@
  ],
  "proven": false,
  "creator": "",
- "original": false
+ "original": true
 }
