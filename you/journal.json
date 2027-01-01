@@ -19,5 +19,14 @@
   "save_ids": [],
   "result": null,
   "outcome": ""
+ },
+ {
+  "id": 6,
+  "at": "2027-01-01T16:06:18.538525+05:30",
+  "situation": "A user asks for a feature demonstration.",
+  "advice": "You're asking: How to respond when a client asks to see a demo of a feature.\nNo save is exactly about this. The closest one:\n\nSay this:\nTry saying: I will show you proof through a live demonstration so you can see how this feature solves your problem.\n\nWhy it works:\nShowing evidence builds trust automatically.\n\nFrom:\nBetter Phrasing for Sales Conversations, Roshan Antony",
+  "save_ids": [],
+  "result": null,
+  "outcome": ""
  }
 ]
